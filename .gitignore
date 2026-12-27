@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+bin/
+index_cache/
+docs/aicte_page.html
+docs/pages_dump.json
+docs/_key_pages.txt
+pitch/frames/
+pitch/audio/
+.env

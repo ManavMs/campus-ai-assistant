@@ -1,0 +1,187 @@
+{
+  "health": {
+    "status": "ok",
+    "on_device": true,
+    "cloud_calls": 0,
+    "document": "AICTE Model Curriculum — B.Tech CSE (AI & Data Science, 2021)",
+    "pdf_pages": 157,
+    "chunks": 224,
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "parameters": "1.54B (Q4_K_M GGUF)",
+    "license": "Apache-2.0",
+    "rss_mb": 1794.0,
+    "system_ram_total_gb": 8.3,
+    "system_ram_avail_gb": 1.1
+  },
+  "demo_easy": {
+    "question": "What is the weightage of Internal Assessment versus the End Semester Exam for theory courses?",
+    "answer": "For Theory Courses:\n- The internal assessment carries 40% weightage.\n- The end semester exam carries 60% weightage.",
+    "mode": "hybrid",
+    "source_pages": [
+      20,
+      21,
+      72
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "chunk_id": 18,
+        "pdf_page": 21,
+        "printed_page": "20",
+        "section_hint": "(The weightage of Internal assessment is 40% and for End Semeste",
+        "text": "(The weightage of Internal assessment is 40% and for End Semester Exam is\n60%)\nThe student has to obtain at least 40% marks individually both in internal\nassessment and end semester exams to pass.\nb. For Practical Courses:\n(The weightage of Internal assessment is 60% and for End Semester Exam is\n40%)\nThe student has to obtain at least 40% marks individually both in internal\nassessment and end semester exams to pass.\nc. For Summer Internship / Projects / Seminar etc.\nEvaluation is based on work done, quality of report, performance in viva-voce,\npresentation etc.\nNote: The internal assessment is based on the student’s performance in mid semester\ntests (two best out of three), quizzes, assignments, class performance, attendance,\nviva-voce in practical, lab record etc.\nG. Mapping of Marks to Grades\nEach course (Theory/Practical) is to be assigned 100 marks, irrespective of the\nnumber of credits, and the mapping of marks to grades may be done as per the\nfollowing table:\nRange of\nMarks\nAssigned Grade\n91-100\nAA/A+\n81-90\nAB/A\n71-80\nBB/B+\n61-70\nBC/B\n51-60\nCC/C+\n46-50\nCD/C\n40-45\nDD/D\n< 40\nFF/F (Fail due to the obtained marks being less than the cutoff)\n-\nFR (Fail due to shortage of attendance requiring, to repeat the course)\n*******",
+        "score": 0.03279,
+        "bm25_score": 39.6252,
+        "dense_score": 0.8716,
+        "mode": "hybrid"
+      },
+      {
+        "rank": 2,
+        "chunk_id": 98,
+        "pdf_page": 72,
+        "printed_page": "71",
+        "section_hint": "5-SUGGESTED ASSESSMENT:",
+        "text": "Teacher preparation with a minimum exposure to at least one 8-day Faculty Development Program on Universal Human Values is deemed essential. 5-SUGGESTED ASSESSMENT: This is a compulsory credit course. The assessment is to provide a fair state of development of the student, so participation in classroom discussions, self-assessment, peer assessment etc. will be used in evaluation. Example: Assessment by faculty mentor: 10 marks Self-assessment: 10 marks Assessment by peers: 10 marks Socially relevant project/Group Activities/Assignments: 20 marks Semester End Examination: 50 marks The overall pass percentage is 40%. In case the student fails, he/she must repeat the course. 6-OUTCOME OF THE COURSE: By the end of the course, students are expected to become more aware of themselves, and their surroundings (family, society, nature); they would become more responsible in life, and in handling problems with sustainable solutions, while keeping human relationships and human nature in mind. They would have better critical ability. They would also become sensitive to their commitment towards what they have understood (human values, human relationship and human society). It is hoped that they would be able to apply what they have learnt to their own self in different day-to-day settings in real life, at least a beginning would be made in this direction. Therefore, the course and further follow up is expected to positively impact common",
+        "score": 0.03226,
+        "bm25_score": 11.2496,
+        "dense_score": 0.7235,
+        "mode": "hybrid"
+      },
+      {
+        "rank": 3,
+        "chunk_id": 17,
+        "pdf_page": 20,
+        "printed_page": "19",
+        "section_hint": "AUDIT COURSES [AU]",
+        "text": "AUDIT COURSES [AU]\nNote: These are mandatory non-credit courses.\nS. No.\nCourse\nCode\nCourse Title\nL\nT\nP\nSemester Credits\n1\nAU101\nSports and Yoga\n3\n0\n0\nI\n0\n2\nAU202\nEnvironmental\nScience\n3\n0\n0\nIV\n0\n3\nAU301\nIndian\nConstitution\n3\n0\n0\nV\n0\nTotal Credits\n0\n*******\nINDUCTION PROGRAM\nThe Essence and Details of Induction program can also be understood from the ‘Detailed\nGuide\non\nStudent\nInduction\nprogram’,\nas\navailable\non\nAICTE\nPortal,\n(Link:https://www.aicteindia.org/sites/default/files/Detailed%20Guide%20on%20Stude\nnt%20Induction%20program.pdf).\nInduction program\n(mandatory)\nThree-week duration\nInduction program for students to\nbe offered right at the start of the\nfirst year.\n• Physical activity\n• Creative Arts\n• Universal Human Values\n• Literary\n• Proficiency Modules\n• Lectures by Eminent People\n• Visits to local Areas\n• Familiarization to Dept./Branch & Innovations\nE. Mandatory Visits/ Workshop/Expert Lectures:\na. It is mandatory to arrange one industrial visit every semester for the students\nof each branch.\nb. It is mandatory to conduct a One-week workshop during the winter break\nafter fifth semester on professional/ industry/ entrepreneurial orientation.\nc. It is mandatory to organize at least one expert lecture per semester for each\nbranch by inviting resource persons from domain specific industry.\nF. Evaluation Scheme (Suggestive only):\na. For Theory Courses:",
+        "score": 0.03031,
+        "bm25_score": 8.6291,
+        "dense_score": 0.6643,
+        "mode": "hybrid"
+      }
+    ],
+    "retrieval_ms": 852.5,
+    "generation_s": 8.249,
+    "total_s": 9.102,
+    "prompt_tokens": 1218,
+    "completion_tokens": 30,
+    "tokens_per_sec": 25.67,
+    "process_rss_mb": 2011.2,
+    "model_name": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "cloud_calls": 0
+  },
+  "demo_hard": {
+    "question": "What must Professional Elective III and Professional Elective IV each be chosen from in Semester VII?",
+    "answer": "Professional Elective III must be chosen from Computer Vision and Image Processing/Natural Language Processing/Speech Processing.\nProfessional Elective IV must be chosen from Genetic Algorithms/Hidden Markov Models/Artificial Neural Networks/Support Vector Machines.",
+    "mode": "hybrid",
+    "source_pages": [
+      18,
+      27,
+      121
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "chunk_id": 14,
+        "pdf_page": 18,
+        "printed_page": "17",
+        "section_hint": "Professional Elective – I 3 0 0 V 3 2 XXNNN Professional Electiv",
+        "text": "Professional Elective – I 3 0 0 V 3 2 XXNNN Professional Elective - II 3 0 0 VI 3 3 XXNNN Professional Elective – III 3 0 0 VII 3 4 XXNNN Professional Elective - IV 3 0 0 VII 3 5 XXNNN Professional Elective - V 3 0 0 VIII 3 6 XXNNN Professional Elective - VI 3 0 0 VIII 3 Total Credits 18 *The Course codes for the elective courses shall be the course code for the elective taken by the student. For detailed list of Professional Elective Courses and syllabus, Refer Appendix I. *******",
+        "score": 0.03227,
+        "bm25_score": 32.152,
+        "dense_score": 0.781,
+        "mode": "hybrid"
+      },
+      {
+        "rank": 2,
+        "chunk_id": 22,
+        "pdf_page": 27,
+        "printed_page": "26",
+        "section_hint": "SEMESTER VI",
+        "text": "SEMESTER VI S.No. Course Code Course Title Weekly Hours L T P C 1 PC302 Data and Internet Security 3 3 0 0 3 2 PC304 Operating Systems 5 3 0 2 4 3 PC306 Computer Networks 5 3 0 2 4 4 XXNNN Professional Elective –II 3 3 0 0 3 5 XXNNN Open Elective -II 3 3 0 0 3 TOTAL 21 15 0 4 17 SEMESTER VII S.No Course Code Course Title Weekly Hours L T P C 1 XXNNN Professional Elective –III (At least one out of Computer Vision and Image Processing/NLP/Speech Processing) 3 3 0 0 3 2 XXNNN Professional Elective – IV (At least of out of GA/HMM/ANN/SVM) 3 3 0 0 3 3 XXNNN Open Elective - III 3 3 0 0 3 4 XXNNN Open Elective - IV 3 3 0 0 3 5 EEC401 Project – I - - - - 3 6 EEC403 Summer Internship – II - - - - 3 TOTAL 12 12 0 0 18 SEMESTER VIII S. No. Course Code Course Title Weekly Hours L T P C 1 XXNNN Professional Elective – V 3 3 0 0 3 2 XXNNN Professional Elective - VI 3 3 0 0 3 3 XXNNN Open Elective - V 3 3 0 0 3 4 EEC402 Project – II",
+        "score": 0.03175,
+        "bm25_score": 32.3789,
+        "dense_score": 0.7031,
+        "mode": "hybrid"
+      },
+      {
+        "rank": 3,
+        "chunk_id": 170,
+        "pdf_page": 121,
+        "printed_page": "120",
+        "section_hint": "SEMESTER VII",
+        "text": "SEMESTER VII\nCourse Code\n:\nXXNNN\nCourse Title\n:\nProfessional Elective III\nNumber of Credits\n:\n3 (L: 3, T: 0, P: 0)\nCourse Category\n:\nPE\nThis professional elective should be one out of Computer Vision and Image processing /\nNatural Language Processing / Speech Processing.\nRefer Appendix I on Professional Electives.\n******\nCourse Code\n:\nXXNNN\nCourse Title\n:\nProfessional Elective IV\nNumber of Credits\n:\n3 (L: 3, T: 0, P: 0)\nCourse Category\n:\nPE\nThis professional elective should be one out of Genetic Algorithms / Hidden Markov\nModels / Artificial Neural Networks / Support Vector Machines.\nRefer Appendix I on Professional Electives.\n******\nCourse Code\n:\nXXNNN\nCourse Title\n:\nOpen Elective III\nNumber of Credits\n:\n3 (L: 3, T: 0, P: 0)\nCourse Category\n:\nPE\nNote: Students may opt the courses as “OPEN ELECTIVE” as provided by the respective\nUniversities\n*******\nCourse Code\n:\nXXNNN\nCourse Title\n:\nOpen Elective IV\nNumber of Credits\n:\n3 (L: 3, T: 0, P: 0)\nCourse Category\n:\nPE\nNote: Students may opt the courses as “OPEN ELECTIVE” as provided by the respective\nUniversities",
+        "score": 0.03175,
+        "bm25_score": 30.6647,
+        "dense_score": 0.7443,
+        "mode": "hybrid"
+      }
+    ],
+    "retrieval_ms": 7.5,
+    "generation_s": 7.648,
+    "total_s": 7.656,
+    "prompt_tokens": 1050,
+    "completion_tokens": 47,
+    "tokens_per_sec": 26.04,
+    "process_rss_mb": 2046.5,
+    "model_name": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "cloud_calls": 0
+  },
+  "demo_trap": {
+    "question": "What is the minimum attendance percentage required to avoid an FR (Fail due to shortage of attendance) grade?",
+    "answer": "Not found in the provided document.",
+    "mode": "hybrid",
+    "source_pages": [
+      21,
+      72,
+      89
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "chunk_id": 18,
+        "pdf_page": 21,
+        "printed_page": "20",
+        "section_hint": "(The weightage of Internal assessment is 40% and for End Semeste",
+        "text": "(The weightage of Internal assessment is 40% and for End Semester Exam is\n60%)\nThe student has to obtain at least 40% marks individually both in internal\nassessment and end semester exams to pass.\nb. For Practical Courses:\n(The weightage of Internal assessment is 60% and for End Semester Exam is\n40%)\nThe student has to obtain at least 40% marks individually both in internal\nassessment and end semester exams to pass.\nc. For Summer Internship / Projects / Seminar etc.\nEvaluation is based on work done, quality of report, performance in viva-voce,\npresentation etc.\nNote: The internal assessment is based on the student’s performance in mid semester\ntests (two best out of three), quizzes, assignments, class performance, attendance,\nviva-voce in practical, lab record etc.\nG. Mapping of Marks to Grades\nEach course (Theory/Practical) is to be assigned 100 marks, irrespective of the\nnumber of credits, and the mapping of marks to grades may be done as per the\nfollowing table:\nRange of\nMarks\nAssigned Grade\n91-100\nAA/A+\n81-90\nAB/A\n71-80\nBB/B+\n61-70\nBC/B\n51-60\nCC/C+\n46-50\nCD/C\n40-45\nDD/D\n< 40\nFF/F (Fail due to the obtained marks being less than the cutoff)\n-\nFR (Fail due to shortage of attendance requiring, to repeat the course)\n*******",
+        "score": 0.03279,
+        "bm25_score": 38.1069,
+        "dense_score": 0.6514,
+        "mode": "hybrid"
+      },
+      {
+        "rank": 2,
+        "chunk_id": 98,
+        "pdf_page": 72,
+        "printed_page": "71",
+        "section_hint": "5-SUGGESTED ASSESSMENT:",
+        "text": "Teacher preparation with a minimum exposure to at least one 8-day Faculty Development Program on Universal Human Values is deemed essential. 5-SUGGESTED ASSESSMENT: This is a compulsory credit course. The assessment is to provide a fair state of development of the student, so participation in classroom discussions, self-assessment, peer assessment etc. will be used in evaluation. Example: Assessment by faculty mentor: 10 marks Self-assessment: 10 marks Assessment by peers: 10 marks Socially relevant project/Group Activities/Assignments: 20 marks Semester End Examination: 50 marks The overall pass percentage is 40%. In case the student fails, he/she must repeat the course. 6-OUTCOME OF THE COURSE: By the end of the course, students are expected to become more aware of themselves, and their surroundings (family, society, nature); they would become more responsible in life, and in handling problems with sustainable solutions, while keeping human relationships and human nature in mind. They would have better critical ability. They would also become sensitive to their commitment towards what they have understood (human values, human relationship and human society). It is hoped that they would be able to apply what they have learnt to their own self in different day-to-day settings in real life, at least a beginning would be made in this direction. Therefore, the course and further follow up is expected to positively impact common",
+        "score": 0.03226,
+        "bm25_score": 7.8582,
+        "dense_score": 0.6469,
+        "mode": "hybrid"
+      },
+      {
+        "rank": 3,
+        "chunk_id": 124,
+        "pdf_page": 89,
+        "printed_page": "88",
+        "section_hint": "SEMESTER IV",
+        "text": "SEMESTER IV Course Code : AU202 Course Title : Environmental Science Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : AU Course Objective: People working in industries or elsewhere essentially require the knowledge of environmental science so as to enable them to work and produce most efficient, economical and eco-friendly finished products. • Solve various engineering problems applying ecosystem to produce eco – friendly products. • Use relevant air and noise control method to solve domestic and industrial problems. • Use relevant water and soil control method to solve domestic and industrial problems. • To recognize relevant energy sources required for domestic and industrial applications. • Solve local solid and e-waste problems. Course Content: Unit-1: Ecosystem • Structure of ecosystem, Biotic & Abiotic components. • Food chain and food web. • Aquatic (Lentic and Lotic) and terrestrial ecosystem. • Carbon, Nitrogen, Sulphur, Phosphorus cycle. • Global warming -Causes, effects, process, Green House Effect, Ozone depletion. Unit–2: Air and, Noise Pollution • Definition of pollution and pollutant, Natural and manmade sources of air pollution (Refrigerants, I.C., Boiler). • Air Pollutants: Types, Particulate Pollutants: Effects and control (Bag filter, Cyclone separator, Electrostatic Precipitator). • Gaseous Pollution Control: Absorber, Catalytic Converter, Effects of air pollution due to Refrigerants, I.C., Boiler. • Noise pollution: sources of pollution, measurement of",
+        "score": 0.01587,
+        "bm25_score": 5.6749,
+        "dense_score": 0.4878,
+        "mode": "hybrid"
+      }
+    ],
+    "retrieval_ms": 8.1,
+    "generation_s": 3.65,
+    "total_s": 3.658,
+    "prompt_tokens": 1175,
+    "completion_tokens": 8,
+    "tokens_per_sec": 22.24,
+    "process_rss_mb": 2045.0,
+    "model_name": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "cloud_calls": 0
+  }
+}

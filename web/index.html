@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusVault AI — 100% On-Device Document Assistant</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a30;
+      --panel-2: #18223d;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --rose: #fb7185;
+      --indigo: #818cf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #162244 0%, var(--bg) 52%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 24px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 16, 32, 0.85);
+      backdrop-filter: blur(10px);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      display: grid; place-items: center; font-weight: 800; font-size: 16px; color: #fff;
+      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25);
+    }
+    .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { font-size: 12px; color: var(--muted); }
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      font-size: 11px; font-weight: 600; padding: 5px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--panel);
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .badge.ok { border-color: rgba(52, 211, 153, 0.35); color: var(--emerald); background: rgba(52, 211, 153, 0.08); }
+    .badge.info { border-color: rgba(56, 189, 248, 0.35); color: var(--accent); background: rgba(56, 189, 248, 0.08); }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+
+    .layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 0;
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    aside {
+      border-right: 1px solid var(--border);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background: rgba(18, 26, 48, 0.45);
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .card h3 {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--muted); margin-bottom: 10px;
+    }
+    .doc-title { font-size: 13.5px; font-weight: 600; line-height: 1.4; margin-bottom: 8px; }
+    .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+    .stat {
+      background: var(--panel-2); border-radius: 8px; padding: 8px 10px;
+      border: 1px solid var(--border);
+    }
+    .stat .val { font-size: 15px; font-weight: 700; color: #fff; }
+    .stat .lbl { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+
+    .toggle-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .toggle-btn {
+      padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--panel-2); color: var(--muted); font-size: 12px; font-weight: 600;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .toggle-btn.active {
+      background: rgba(56, 189, 248, 0.15); border-color: var(--accent); color: #fff;
+    }
+    .hint { font-size: 11px; color: var(--muted); margin-top: 8px; line-height: 1.45; }
+
+    .sample-btn {
+      width: 100%; text-align: left; padding: 8px 10px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+      font-size: 12px; line-height: 1.35; cursor: pointer; margin-bottom: 6px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .sample-btn:hover { border-color: var(--accent); background: rgba(56, 189, 248, 0.08); }
+    .sample-tag { font-size: 10px; font-weight: 700; text-transform: uppercase; margin-right: 6px; }
+    .tag-easy { color: var(--emerald); }
+    .tag-hard { color: var(--amber); }
+    .tag-unans { color: var(--rose); }
+
+    .pdf-link {
+      display: block; text-align: center; text-decoration: none;
+      margin-top: 10px; padding: 8px; border-radius: 8px;
+      background: rgba(129, 140, 248, 0.14); border: 1px solid rgba(129, 140, 248, 0.35);
+      color: #c7d2fe; font-size: 12px; font-weight: 600;
+    }
+
+    main {
+      display: flex; flex-direction: column; height: calc(100vh - 67px);
+      padding: 20px 26px;
+    }
+    #feed {
+      flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 18px;
+      padding-right: 4px; padding-bottom: 16px;
+    }
+    .empty {
+      margin: auto; text-align: center; max-width: 560px; color: var(--muted);
+    }
+    .empty h2 { font-size: 24px; color: #fff; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .empty p { font-size: 14px; line-height: 1.6; }
+
+    .qa-block { display: flex; flex-direction: column; gap: 10px; }
+    .q-bubble {
+      align-self: flex-end; max-width: 78%;
+      background: linear-gradient(135deg, #1d4ed8, #4338ca);
+      color: #fff; padding: 12px 16px; border-radius: 14px 14px 2px 14px;
+      font-size: 14px; line-height: 1.45; box-shadow: 0 8px 24px rgba(29, 78, 216, 0.25);
+    }
+    .a-card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 14px; padding: 16px 18px; max-width: 96%;
+    }
+    .a-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 10px; font-size: 12px; color: var(--muted);
+    }
+    .a-title { font-weight: 700; color: var(--accent); display: flex; align-items: center; gap: 8px; }
+    .a-body { font-size: 14.5px; line-height: 1.65; color: #f1f5f9; white-space: pre-wrap; }
+    .cite-pill {
+      display: inline-block; padding: 1px 7px; border-radius: 6px;
+      background: rgba(52, 211, 153, 0.14); border: 1px solid rgba(52, 211, 153, 0.4);
+      color: var(--emerald); font-size: 12px; font-weight: 700; margin: 0 2px;
+    }
+    .metrics-bar {
+      display: flex; gap: 14px; flex-wrap: wrap;
+      margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border);
+      font-size: 11.5px; color: var(--muted);
+    }
+    .metrics-bar strong { color: var(--text); }
+    .sources-wrap { margin-top: 12px; }
+    .sources-label {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--muted); margin-bottom: 8px; font-weight: 700;
+    }
+    .sources-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .src-card {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px; font-size: 11.5px;
+    }
+    .src-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .pg-badge {
+      background: rgba(56, 189, 248, 0.16); color: var(--accent);
+      padding: 2px 7px; border-radius: 6px; font-weight: 700; font-size: 11px;
+    }
+    .src-score { color: var(--muted); font-size: 10.5px; }
+    .src-hint { color: #cbd5e1; font-weight: 600; font-size: 11px; margin-bottom: 5px; }
+    .src-text {
+      color: var(--muted); line-height: 1.45; font-size: 11px;
+      display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden;
+    }
+
+    form.composer {
+      display: flex; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border);
+    }
+    input[type="text"] {
+      flex: 1; padding: 13px 16px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--panel); color: #fff;
+      font-size: 14px; outline: none;
+    }
+    input[type="text"]:focus { border-color: var(--accent); }
+    button#sendBtn {
+      padding: 0 22px; border-radius: 12px; border: none; cursor: pointer;
+      background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff;
+      font-weight: 700; font-size: 14px;
+    }
+    button#sendBtn:disabled { opacity: 0.55; cursor: wait; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">CV</div>
+      <div>
+        <h1>CampusVault AI</h1>
+        <p>On-Device Document Intelligence • Zero Data Leaves Your Laptop</p>
+      </div>
+    </div>
+    <div class="badges">
+      <span class="badge ok"><span class="dot"></span>100% Local • 0 Cloud Calls</span>
+      <span class="badge info" id="modelBadge">Qwen2.5-1.5B-Instruct (Q4_K_M)</span>
+      <span class="badge" id="ramBadge">RSS: loading…</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <div class="card">
+        <h3>Indexed Public Document</h3>
+        <div class="doc-title" id="docName">AICTE Model Curriculum — B.Tech CSE (AI &amp; Data Science, 2021)</div>
+        <div class="stat-grid">
+          <div class="stat"><div class="val" id="pageCount">157</div><div class="lbl">PDF Pages</div></div>
+          <div class="stat"><div class="val" id="chunkCount">—</div><div class="lbl">Text Chunks</div></div>
+          <div class="stat"><div class="val">1.54B</div><div class="lbl">Model Params</div></div>
+          <div class="stat"><div class="val">Apache-2.0</div><div class="lbl">License</div></div>
+        </div>
+        <a class="pdf-link" href="/api/pdf" target="_blank">Open Source PDF ↗</a>
+      </div>
+
+      <div class="card">
+        <h3>Retrieval Method (Ablation)</h3>
+        <div class="toggle-group">
+          <button type="button" class="toggle-btn" id="btnBm25" onclick="setMode('bm25')">BM25 (v1)</button>
+          <button type="button" class="toggle-btn active" id="btnHybrid" onclick="setMode('hybrid')">Hybrid RRF (v2)</button>
+        </div>
+        <p class="hint" id="modeHint">
+          <strong>Hybrid RRF (v2):</strong> Combines BM25 keyword matching with local BGE-small-en-v1.5 ONNX embeddings via Reciprocal Rank Fusion.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Try a Test Question</h3>
+        <button class="sample-btn" onclick="askSample('How many total credits are proposed for the four-year B.Tech in AI and Data Science program?')">
+          <span class="sample-tag tag-easy">Easy</span>Total credits for 4-year B.Tech AI&amp;DS?
+        </button>
+        <button class="sample-btn" onclick="askSample('Which mandatory non-credit audit courses are listed and in which semesters?')">
+          <span class="sample-tag tag-hard">Hard</span>Mandatory audit courses &amp; semesters?
+        </button>
+        <button class="sample-btn" onclick="askSample('Compare the credits for Basic Science Courses versus Engineering Science Courses.')">
+          <span class="sample-tag tag-hard">Hard</span>Compare BS vs ES total credits
+        </button>
+        <button class="sample-btn" onclick="askSample('What is the annual tuition fee for B.Tech AI and Data Science in this curriculum?')">
+          <span class="sample-tag tag-unans">Trap</span>Annual tuition fee (not in PDF)?
+        </button>
+      </div>
+    </aside>
+
+    <main>
+      <div id="feed">
+        <div class="empty" id="emptyState">
+          <h2>Ask anything inside the 157-page curriculum</h2>
+          <p>
+            Every answer is generated strictly on your laptop's CPU using a quantized <strong>1.5B parameter open-source model</strong>,
+            citing exact PDF pages and showing verbatim source passages. No cloud API. No per-token fee. Full data privacy.
+          </p>
+        </div>
+      </div>
+
+      <form class="composer" onsubmit="handleSubmit(event)">
+        <input id="questionInput" type="text" placeholder="Ask about courses, credits, semesters, electives, or test an out-of-scope question…" autocomplete="off" />
+        <button id="sendBtn" type="submit">Ask Locally</button>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    let currentMode = 'hybrid';
+
+    function setMode(mode) {
+      currentMode = mode;
+      document.getElementById('btnBm25').classList.toggle('active', mode === 'bm25');
+      document.getElementById('btnHybrid').classList.toggle('active', mode === 'hybrid');
+      document.getElementById('modeHint').innerHTML = mode === 'hybrid'
+        ? '<strong>Hybrid RRF (v2):</strong> Combines BM25 keyword matching with local BGE-small-en-v1.5 ONNX embeddings via Reciprocal Rank Fusion.'
+        : '<strong>BM25 Baseline (v1):</strong> Classic exact keyword matching only. Fast, but misses synonyms and paraphrased questions.';
+    }
+
+    function escapeHtml(s) {
+      return (s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function highlightCitations(text) {
+      return escapeHtml(text).replace(/\[Page\s+([0-9,\s]+)\]/gi, '<span class="cite-pill">Page $1</span>');
+    }
+
+    async function loadHealth() {
+      try {
+        const res = await fetch('/api/health');
+        const d = await res.json();
+        document.getElementById('docName').textContent = d.document;
+        document.getElementById('pageCount').textContent = d.pdf_pages;
+        document.getElementById('chunkCount').textContent = d.chunks;
+        document.getElementById('ramBadge').textContent = `RSS: ${d.rss_mb} MB • Sys ${d.system_ram_total_gb} GB`;
+      } catch (e) {
+        document.getElementById('ramBadge').textContent = 'Server offline';
+      }
+    }
+
+    function askSample(q) {
+      document.getElementById('questionInput').value = q;
+      submitQuestion(q);
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const q = document.getElementById('questionInput').value.trim();
+      if (!q) return;
+      submitQuestion(q);
+    }
+
+    async function submitQuestion(q) {
+      const empty = document.getElementById('emptyState');
+      if (empty) empty.remove();
+
+      const feed = document.getElementById('feed');
+      const block = document.createElement('div');
+      block.className = 'qa-block';
+      block.innerHTML = `
+        <div class="q-bubble">${escapeHtml(q)}</div>
+        <div class="a-card"><div class="a-header"><span class="a-title">Running local SLM (${currentMode.toUpperCase()})…</span></div><div class="a-body" style="color:#94a3b8">Retrieving exact PDF passages and generating answer on CPU…</div></div>
+      `;
+      feed.appendChild(block);
+      feed.scrollTop = feed.scrollHeight;
+
+      const btn = document.getElementById('sendBtn');
+      const input = document.getElementById('questionInput');
+      btn.disabled = true; input.disabled = true;
+
+      try {
+        const res = await fetch('/api/ask', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ question: q, mode: currentMode, top_k: 3 })
+        });
+        const d = await res.json();
+        const pagesText = (d.source_pages || []).map(p => `p.${p}`).join(', ');
+        const srcHtml = (d.passages || []).map(p => `
+          <div class="src-card">
+            <div class="src-top">
+              <span class="pg-badge">PDF p.${p.pdf_page}${p.printed_page ? ` (doc p.${p.printed_page})` : ''}</span>
+              <span class="src-score">${d.mode === 'hybrid' ? `RRF ${p.score} | vec ${p.dense_score}` : `BM25 ${p.score}`}</span>
+            </div>
+            <div class="src-hint">${escapeHtml(p.section_hint)}</div>
+            <div class="src-text">${escapeHtml(p.text)}</div>
+          </div>
+        `).join('');
+
+        block.querySelector('.a-card').innerHTML = `
+          <div class="a-header">
+            <span class="a-title">CampusVault Answer • ${d.mode === 'hybrid' ? 'Hybrid RRF (v2)' : 'BM25 (v1)'}</span>
+            <span>Sources: <strong>${pagesText || 'none'}</strong></span>
+          </div>
+          <div class="a-body">${highlightCitations(d.answer)}</div>
+          <div class="metrics-bar">
+            <span>Latency: <strong>${d.total_s}s</strong></span>
+            <span>Retrieval: <strong>${d.retrieval_ms} ms</strong></span>
+            <span>Speed: <strong>${d.tokens_per_sec} tok/s</strong></span>
+            <span>Tokens: <strong>${d.prompt_tokens} in / ${d.completion_tokens} out</strong></span>
+            <span>RAM RSS: <strong>${d.process_rss_mb} MB</strong></span>
+            <span style="color:#34d399">Cloud calls: <strong>0</strong></span>
+          </div>
+          <div class="sources-wrap">
+            <div class="sources-label">Verbatim Passages Retrieved from Document</div>
+            <div class="sources-grid">${srcHtml}</div>
+          </div>
+        `;
+        document.getElementById('ramBadge').textContent = `RSS: ${d.process_rss_mb} MB`;
+      } catch (err) {
+        block.querySelector('.a-card').innerHTML = `<div class="a-body" style="color:#fb7185">Error: ${escapeHtml(err.message)}</div>`;
+      } finally {
+        btn.disabled = false; input.disabled = false; input.value = ''; input.focus();
+        feed.scrollTop = feed.scrollHeight;
+      }
+    }
+
+    loadHealth();
+  </script>
+</body>
+</html>

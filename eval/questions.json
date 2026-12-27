@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "How many total credits are proposed for the four-year B.Tech/B.E. in Computer Science and Engineering (AI&DS)?",
+    "expected_answer": "163 credits.",
+    "expected_pages": [15],
+    "key_facts": ["163"]
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "According to the credit definition, how many credits is 1 hour of Practical (P) per week?",
+    "expected_answer": "0.5 credit (and 2 hours of Practical per week equals 1 credit).",
+    "expected_pages": [15],
+    "key_facts": ["0.5"]
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "Who is the Director of IIT Bhilai listed on the Committee for Model Curriculum?",
+    "expected_answer": "Prof. Rajat Moona.",
+    "expected_pages": [9],
+    "key_facts": ["rajat moona"]
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "How long is the mandatory Student Induction Program offered at the start of the first year?",
+    "expected_answer": "Three weeks (3-week duration).",
+    "expected_pages": [20, 25, 147],
+    "key_facts": ["three", "3"]
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What is the weightage of Internal Assessment versus the End Semester Exam for theory courses?",
+    "expected_answer": "40% Internal Assessment and 60% End Semester Exam.",
+    "expected_pages": [21],
+    "key_facts": ["40%", "60%"]
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "In the grade mapping table, what grade corresponds to marks in the range 91-100?",
+    "expected_answer": "AA/A+.",
+    "expected_pages": [21],
+    "key_facts": ["aa", "a+"]
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "What is the course code and title of the Semester VI course on security?",
+    "expected_answer": "PC302 - Data and Internet Security (3 credits).",
+    "expected_pages": [18, 27, 113],
+    "key_facts": ["pc302", "data and internet security"]
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "On which date did AICTE hold its 49th council meeting approving the curriculum revision package?",
+    "expected_answer": "14 March 2017 (14.03.2017).",
+    "expected_pages": [7, 147],
+    "key_facts": ["14.03.2017", "14th march 2017", "2017"]
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "Name the two textbooks listed for Machine Learning (PC208).",
+    "expected_answer": "1) Kevin Murphy, Machine Learning: A Probabilistic Perspective (MIT Press, 2012); 2) Jeeva Jose, Introduction to Machine Learning (Khanna Book Publishing Company, 2020).",
+    "expected_pages": [96],
+    "key_facts": ["kevin murphy", "jeeva jose"]
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What hardware kits are used in the IoT Labs practicals listed in Semester V?",
+    "expected_answer": "Raspberry Pi and Arduino kits.",
+    "expected_pages": [105],
+    "key_facts": ["raspberry pi", "arduino"]
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "List all three mandatory non-credit Audit Courses along with their course codes and the semesters in which they are offered.",
+    "expected_answer": "AU101 Sports and Yoga (Semester I), AU202 Environmental Science (Semester IV), and AU301 Indian Constitution (Semester V), each with 0 credits.",
+    "expected_pages": [20, 25, 26],
+    "key_facts": ["au101", "au202", "au301", "sports and yoga", "environmental science", "indian constitution"]
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "Compare the total credits and number of courses in Basic Science [BS] versus Engineering Science [ES].",
+    "expected_answer": "Basic Science [BS] has 5 courses totaling 23 credits; Engineering Science [ES] has 6 courses totaling 22 credits. BS has 1 more credit and 1 fewer course.",
+    "expected_pages": [15, 17],
+    "key_facts": ["23", "22", "5", "6"]
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "What does the three-digit course level coding scheme mean for the hundred's digit and odd/even suffixes?",
+    "expected_answer": "The hundred's digit signifies the year the course is offered (1xx = 1st year, 2xx = 2nd year, 3xx = 3rd year). Odd numbers are for odd-semester courses and even numbers are for even-semester courses.",
+    "expected_pages": [16],
+    "key_facts": ["odd", "even", "year", "hundred"]
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "How is the evaluation weightage inverted between Theory courses and Practical courses, and what is the minimum passing rule?",
+    "expected_answer": "Theory: 40% Internal Assessment / 60% End Semester Exam. Practical: 60% Internal Assessment / 40% End Semester Exam. In both, students must obtain at least 40% individually in internal assessment and end semester exams to pass.",
+    "expected_pages": [21],
+    "key_facts": ["40%", "60%", "individually"]
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "List all five Employment Enhancement Courses (EEC) with their codes, semesters, and credits in the summary table.",
+    "expected_answer": "EEC202 Independent Project (Sem III, 1.5 cr), EEC301 Summer Internship-I (Sem V, 1.5 cr), EEC401 Project-I (Sem VII, 3 cr), EEC403 Summer Internship-II (Sem VII, 3 cr), EEC402 Project-II (Sem VIII, 7 cr). Total = 16 credits.",
+    "expected_pages": [19],
+    "key_facts": ["eec202", "eec301", "eec401", "eec403", "eec402", "16"]
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "What are the three mandatory industry-exposure activities listed in Section E (visits, workshops, and lectures)?",
+    "expected_answer": "1) One industrial visit every semester per branch; 2) A one-week workshop during winter break after the fifth semester on professional/industry/entrepreneurial orientation; 3) At least one expert lecture per semester per branch by domain-specific industry resource persons.",
+    "expected_pages": [20],
+    "key_facts": ["industrial visit", "one-week", "winter break", "expert lecture"]
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "How many total credits are in Semester III and which course in Semester III has the highest credits?",
+    "expected_answer": "Semester III has 27.5 total credits. The highest-credit course is BS201 Mathematics-III (Probability and Statistics) with 4 credits.",
+    "expected_pages": [25],
+    "key_facts": ["27.5", "bs201", "mathematics", "4"]
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "What must Professional Elective III and Professional Elective IV each be chosen from in Semester VII?",
+    "expected_answer": "Professional Elective III: one out of Computer Vision and Image Processing / Natural Language Processing / Speech Processing. Professional Elective IV: one out of Genetic Algorithms (GA) / Hidden Markov Models (HMM) / Artificial Neural Networks (ANN) / Support Vector Machines (SVM).",
+    "expected_pages": [27, 121],
+    "key_facts": ["computer vision", "natural language processing", "speech processing", "genetic algorithms", "svm"]
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "Who chairs the Student Activity Cell and how many faculty members belong to the SIP Cell according to Appendix II?",
+    "expected_answer": "The Director, Principal, or Dean of Student Affairs chairs the Student Activity Cell. The SIP Cell has 5 to 7 faculty members (with help from student volunteers).",
+    "expected_pages": [154],
+    "key_facts": ["director", "dean", "5 to 7"]
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "Which course mentions how GPUs are used in Deep Learning Networks, and who are the two reference authors listed right after its textbooks?",
+    "expected_answer": "Machine Learning (PC208). Its two references are Trevor Hastie, Robert Tibshirani & Jerome Friedman (The Elements of Statistical Learning, Springer 2009) and Christopher Bishop (Pattern Recognition and Machine Learning, Springer 2007).",
+    "expected_pages": [96],
+    "key_facts": ["hastie", "bishop", "2009", "2007"]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "question": "What is the minimum attendance percentage required to avoid an FR (Fail due to shortage of attendance) grade?",
+    "expected_answer": "Not found in the provided document. (The PDF defines FR on p.21 as fail due to shortage of attendance but never specifies a percentage cutoff like 75%.)",
+    "expected_pages": [],
+    "key_facts": []
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "question": "What is the minimum CGPA required to graduate with Honours in this B.Tech AI & Data Science program?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_pages": [],
+    "key_facts": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "question": "Which specific NVIDIA GPU model (such as A100 or H100) does AICTE require colleges to buy for the Applied AI lab?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_pages": [],
+    "key_facts": []
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "question": "How much scholarship money does AICTE award annually to top-ranked students in this AI & Data Science program?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_pages": [],
+    "key_facts": []
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "question": "Does this curriculum require a mandatory course on ChatGPT, Kubernetes deployment, or prompt engineering?",
+    "expected_answer": "Not found in the provided document.",
+    "expected_pages": [],
+    "key_facts": []
+  }
+]

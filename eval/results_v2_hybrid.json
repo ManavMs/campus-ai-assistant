@@ -1,0 +1,1269 @@
+{
+  "mode": "hybrid",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "top_k": 3,
+  "num_questions": 25,
+  "suite_wall_s": 172.39,
+  "avg_latency_s": 6.895,
+  "avg_retrieval_ms": 72.5,
+  "avg_tokens_per_sec": 21.2,
+  "peak_rss_mb": 2276.7,
+  "startup_rss_mb": 1770.0,
+  "system_ram_total_gb": 8.3,
+  "system_ram_avail_start_gb": 0.83,
+  "system_ram_avail_end_gb": 0.85,
+  "retrieval_hit_rate_pct": 95.0,
+  "cloud_calls": 0,
+  "results": [
+    {
+      "id": "E01",
+      "category": "easy",
+      "question": "How many total credits are proposed for the four-year B.Tech/B.E. in Computer Science and Engineering (AI&DS)?",
+      "expected_answer": "163 credits.",
+      "expected_pages": [
+        15
+      ],
+      "key_facts": [
+        "163"
+      ],
+      "answer": "163*",
+      "retrieved_pages": [
+        1,
+        3,
+        15
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 1463.7,
+      "generation_s": 2.872,
+      "total_s": 4.336,
+      "prompt_tokens": 675,
+      "completion_tokens": 5,
+      "tokens_per_sec": 23.37,
+      "process_rss_mb": 2164.1,
+      "top_snippets": [
+        {
+          "pdf_page": 15,
+          "score": 0.03279,
+          "bm25_score": 26.6743,
+          "dense_score": 0.7383,
+          "excerpt": "GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hours Practical (P) per week 1 Credit B. Range of Credits: In the light of the fact tha"
+        },
+        {
+          "pdf_page": 3,
+          "score": 0.03175,
+          "bm25_score": 12.7726,
+          "dense_score": 0.6999,
+          "excerpt": "Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION NELSON MANDELA MARG, Vasant Kunj, New Delhi – 110070 www.aicte-india.org"
+        },
+        {
+          "pdf_page": 1,
+          "score": 0.03175,
+          "bm25_score": 12.7059,
+          "dense_score": 0.703,
+          "excerpt": "2021 Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence & Data Science (AI&DS) ALL INDIA COUNCIL FOR TECHNICAL EDUCATION Nelson Mandela Marg, Vasant Kunj, New Delhi 110070 www.aicte-india.org"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "category": "easy",
+      "question": "According to the credit definition, how many credits is 1 hour of Practical (P) per week?",
+      "expected_answer": "0.5 credit (and 2 hours of Practical per week equals 1 credit).",
+      "expected_pages": [
+        15
+      ],
+      "key_facts": [
+        "0.5"
+      ],
+      "answer": "According to the credit definition on page 15, 1 hour of Practical (P) per week is equivalent to 0.5 Credit.",
+      "retrieved_pages": [
+        15,
+        16,
+        25
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 13.5,
+      "generation_s": 9.583,
+      "total_s": 9.597,
+      "prompt_tokens": 1373,
+      "completion_tokens": 31,
+      "tokens_per_sec": 21.93,
+      "process_rss_mb": 2163.7,
+      "top_snippets": [
+        {
+          "pdf_page": 15,
+          "score": 0.03279,
+          "bm25_score": 26.5077,
+          "dense_score": 0.741,
+          "excerpt": "GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hours Practical (P) per week 1 Credit B. Range of Credits: In the light of the fact tha"
+        },
+        {
+          "pdf_page": 25,
+          "score": 0.03008,
+          "bm25_score": 4.9627,
+          "dense_score": 0.6286,
+          "excerpt": "SEMESTER I S. No. Course Code Course Title L T P Credit 3 WEEKS COMPULSORY INDUCTION PROGRAM 1 BS101 Physics-I 3 1 3 5.5 2 BS103 Mathematics-I 3 1 0 4 3 ES101 Basic Electrical Engineering 3 1 2 5 4 ES103 Engineering Graphics & Design 1 0 4 3 5 AU101 Sports and"
+        },
+        {
+          "pdf_page": 16,
+          "score": 0.02964,
+          "bm25_score": 5.0806,
+          "dense_score": 0.6104,
+          "excerpt": "D. Course code and definition: Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science Courses PC Program Core Courses PE Program Elective Courses OE Open Elective Courses "
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "category": "easy",
+      "question": "Who is the Director of IIT Bhilai listed on the Committee for Model Curriculum?",
+      "expected_answer": "Prof. Rajat Moona.",
+      "expected_pages": [
+        9
+      ],
+      "key_facts": [
+        "rajat moona"
+      ],
+      "answer": "Prof. Rajat Moona is the Director of IIT Bhilai listed on the Committee for Model Curriculum. This can be inferred from the first excerpt where it mentions \"Director, IIT Bhilai\" under the name Prof. Rajat Moona.",
+      "retrieved_pages": [
+        7,
+        9
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 11.5,
+      "generation_s": 6.885,
+      "total_s": 6.896,
+      "prompt_tokens": 659,
+      "completion_tokens": 54,
+      "tokens_per_sec": 19.86,
+      "process_rss_mb": 2202.3,
+      "top_snippets": [
+        {
+          "pdf_page": 9,
+          "score": 0.03279,
+          "bm25_score": 33.9769,
+          "dense_score": 0.7729,
+          "excerpt": "Committee for Model Curriculum S. No. Member Name Designation & Organization 1 Prof. Rajat Moona Director, IIT Bhilai 2 Prof. Uday B. Desai Director, IIT Hyderabad"
+        },
+        {
+          "pdf_page": 7,
+          "score": 0.03175,
+          "bm25_score": 12.696,
+          "dense_score": 0.6474,
+          "excerpt": "emphasis on industry requirements and market trends, employability and problem solving approach is given. After due deliberations, the scheme and syllabus have been formulated. Salient features of this model curriculum are enumerated as under: • Reduced number"
+        },
+        {
+          "pdf_page": 7,
+          "score": 0.03126,
+          "bm25_score": 12.7683,
+          "dense_score": 0.6424,
+          "excerpt": "AICTE who all have been instrumental and encouraging throughout the process of development of this model curriculum. I appreciate the dedication put by the Dr. Pradeep C. Bhaskar, Assistant Director (P&AP); Mr. Rakesh Kumar Pandit Young Professional (P&AP); an"
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "category": "easy",
+      "question": "How long is the mandatory Student Induction Program offered at the start of the first year?",
+      "expected_answer": "Three weeks (3-week duration).",
+      "expected_pages": [
+        20,
+        25,
+        147
+      ],
+      "key_facts": [
+        "three",
+        "3"
+      ],
+      "answer": "The mandatory Student Induction Program (SIP) is three weeks long and is offered right at the start of the first year.",
+      "retrieved_pages": [
+        7,
+        20,
+        147
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 12.7,
+      "generation_s": 7.004,
+      "total_s": 7.017,
+      "prompt_tokens": 1174,
+      "completion_tokens": 27,
+      "tokens_per_sec": 22.31,
+      "process_rss_mb": 2217.4,
+      "top_snippets": [
+        {
+          "pdf_page": 20,
+          "score": 0.03279,
+          "bm25_score": 28.1697,
+          "dense_score": 0.8079,
+          "excerpt": "AUDIT COURSES [AU] Note: These are mandatory non-credit courses. S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental Science 3 0 0 IV 0 3 AU301 Indian Constitution 3 0 0 V 0 Total Credits 0 ******* IND"
+        },
+        {
+          "pdf_page": 147,
+          "score": 0.03151,
+          "bm25_score": 11.6828,
+          "dense_score": 0.7453,
+          "excerpt": "Appendix – II: A Guide to Induction Program Introduction In its 49th meeting, held on 14th March 2017, AICTE approved a package of measures for further improving the quality of technical education in the country. This 3-week mandatory Student Induction Program"
+        },
+        {
+          "pdf_page": 7,
+          "score": 0.03078,
+          "bm25_score": 11.8164,
+          "dense_score": 0.6909,
+          "excerpt": "PREFACE Taking cognizance of growing concern about quality of technical education in India, AICTE in its 49th council meeting held on 14.03.2017 approved a package of measures for improving quality of technical education - Revision of Curriculum, Mandatory Int"
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "category": "easy",
+      "question": "What is the weightage of Internal Assessment versus the End Semester Exam for theory courses?",
+      "expected_answer": "40% Internal Assessment and 60% End Semester Exam.",
+      "expected_pages": [
+        21
+      ],
+      "key_facts": [
+        "40%",
+        "60%"
+      ],
+      "answer": "For Theory Courses:\nThe internal assessment carries 40% weightage and the end semester exam carries 60% weightage.",
+      "retrieved_pages": [
+        20,
+        21,
+        72
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 11.1,
+      "generation_s": 5.659,
+      "total_s": 5.671,
+      "prompt_tokens": 1218,
+      "completion_tokens": 28,
+      "tokens_per_sec": 20.0,
+      "process_rss_mb": 2216.6,
+      "top_snippets": [
+        {
+          "pdf_page": 21,
+          "score": 0.03279,
+          "bm25_score": 39.6252,
+          "dense_score": 0.8716,
+          "excerpt": "(The weightage of Internal assessment is 40% and for End Semester Exam is 60%) The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass. b. For Practical Courses: (The weightage of Internal assessment"
+        },
+        {
+          "pdf_page": 72,
+          "score": 0.03226,
+          "bm25_score": 11.2496,
+          "dense_score": 0.7235,
+          "excerpt": "Teacher preparation with a minimum exposure to at least one 8-day Faculty Development Program on Universal Human Values is deemed essential. 5-SUGGESTED ASSESSMENT: This is a compulsory credit course. The assessment is to provide a fair state of development of"
+        },
+        {
+          "pdf_page": 20,
+          "score": 0.03031,
+          "bm25_score": 8.6291,
+          "dense_score": 0.6643,
+          "excerpt": "AUDIT COURSES [AU] Note: These are mandatory non-credit courses. S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental Science 3 0 0 IV 0 3 AU301 Indian Constitution 3 0 0 V 0 Total Credits 0 ******* IND"
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "category": "easy",
+      "question": "In the grade mapping table, what grade corresponds to marks in the range 91-100?",
+      "expected_answer": "AA/A+.",
+      "expected_pages": [
+        21
+      ],
+      "key_facts": [
+        "aa",
+        "a+"
+      ],
+      "answer": "In the grade mapping table, a mark of 91-100 corresponds to an assigned grade of AA/A+.",
+      "retrieved_pages": [
+        11,
+        21,
+        72
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 14.8,
+      "generation_s": 6.174,
+      "total_s": 6.189,
+      "prompt_tokens": 1023,
+      "completion_tokens": 26,
+      "tokens_per_sec": 21.3,
+      "process_rss_mb": 2250.8,
+      "top_snippets": [
+        {
+          "pdf_page": 21,
+          "score": 0.03279,
+          "bm25_score": 35.525,
+          "dense_score": 0.67,
+          "excerpt": "(The weightage of Internal assessment is 40% and for End Semester Exam is 60%) The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass. b. For Practical Courses: (The weightage of Internal assessment"
+        },
+        {
+          "pdf_page": 11,
+          "score": 0.03175,
+          "bm25_score": 4.8557,
+          "dense_score": 0.6483,
+          "excerpt": "Table of Contents S. No. Title From To 1 General Course Structure & Theme 14 21 2 Semester Wise Structure 22 27 3 Semester I 28 49 4 Semester II 50 71 5 Semester III 72 85 6 Semester IV 86 99 7 Semester V 100 109 8 Semester VI 110 117 9 Semester VII 118 121 10"
+        },
+        {
+          "pdf_page": 72,
+          "score": 0.03021,
+          "bm25_score": 8.2148,
+          "dense_score": 0.5941,
+          "excerpt": "Teacher preparation with a minimum exposure to at least one 8-day Faculty Development Program on Universal Human Values is deemed essential. 5-SUGGESTED ASSESSMENT: This is a compulsory credit course. The assessment is to provide a fair state of development of"
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "category": "easy",
+      "question": "What is the course code and title of the Semester VI course on security?",
+      "expected_answer": "PC302 - Data and Internet Security (3 credits).",
+      "expected_pages": [
+        18,
+        27,
+        113
+      ],
+      "key_facts": [
+        "pc302",
+        "data and internet security"
+      ],
+      "answer": "The course code for the Security course in Semester VI is PC302, and its title is Data and Internet Security.",
+      "retrieved_pages": [
+        27,
+        113,
+        125
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 22.4,
+      "generation_s": 4.703,
+      "total_s": 4.726,
+      "prompt_tokens": 1175,
+      "completion_tokens": 26,
+      "tokens_per_sec": 22.37,
+      "process_rss_mb": 2276.7,
+      "top_snippets": [
+        {
+          "pdf_page": 27,
+          "score": 0.03279,
+          "bm25_score": 17.5819,
+          "dense_score": 0.8028,
+          "excerpt": "SEMESTER VI S.No. Course Code Course Title Weekly Hours L T P C 1 PC302 Data and Internet Security 3 3 0 0 3 2 PC304 Operating Systems 5 3 0 2 4 3 PC306 Computer Networks 5 3 0 2 4 4 XXNNN Professional Elective –II 3 3 0 0 3 5 XXNNN Open Elective -II 3 3 0 0 3"
+        },
+        {
+          "pdf_page": 113,
+          "score": 0.03226,
+          "bm25_score": 15.5193,
+          "dense_score": 0.7931,
+          "excerpt": "SEMESTER VI Course Code : PC302 Course Title : Data and Internet Security Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PC Course Objective: This course is primarily aims at introducing the concepts of data security starting with the goals of data"
+        },
+        {
+          "pdf_page": 125,
+          "score": 0.03126,
+          "bm25_score": 11.9935,
+          "dense_score": 0.7565,
+          "excerpt": "SEMESTER VIII Course Code : XXNNN Course Title : Professional Elective V Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE Note: This professional elective should be one out of Computer Vision and Image processing / Natural Language Processing / Sp"
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "category": "easy",
+      "question": "On which date did AICTE hold its 49th council meeting approving the curriculum revision package?",
+      "expected_answer": "14 March 2017 (14.03.2017).",
+      "expected_pages": [
+        7,
+        147
+      ],
+      "key_facts": [
+        "14.03.2017",
+        "14th march 2017",
+        "2017"
+      ],
+      "answer": "AICTE held its 49th council meeting on 14.03.2017 to approve a package of measures for improving the quality of technical education, including revisions of curriculum, mandatory internship, and Student Induction Program.",
+      "retrieved_pages": [
+        7,
+        147
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 13.4,
+      "generation_s": 6.531,
+      "total_s": 6.545,
+      "prompt_tokens": 889,
+      "completion_tokens": 52,
+      "tokens_per_sec": 21.32,
+      "process_rss_mb": 2198.7,
+      "top_snippets": [
+        {
+          "pdf_page": 7,
+          "score": 0.03279,
+          "bm25_score": 30.7249,
+          "dense_score": 0.6883,
+          "excerpt": "PREFACE Taking cognizance of growing concern about quality of technical education in India, AICTE in its 49th council meeting held on 14.03.2017 approved a package of measures for improving quality of technical education - Revision of Curriculum, Mandatory Int"
+        },
+        {
+          "pdf_page": 147,
+          "score": 0.03226,
+          "bm25_score": 16.3715,
+          "dense_score": 0.6254,
+          "excerpt": "Appendix – II: A Guide to Induction Program Introduction In its 49th meeting, held on 14th March 2017, AICTE approved a package of measures for further improving the quality of technical education in the country. This 3-week mandatory Student Induction Program"
+        },
+        {
+          "pdf_page": 7,
+          "score": 0.03175,
+          "bm25_score": 13.8274,
+          "dense_score": 0.6201,
+          "excerpt": "AICTE who all have been instrumental and encouraging throughout the process of development of this model curriculum. I appreciate the dedication put by the Dr. Pradeep C. Bhaskar, Assistant Director (P&AP); Mr. Rakesh Kumar Pandit Young Professional (P&AP); an"
+        }
+      ]
+    },
+    {
+      "id": "E09",
+      "category": "easy",
+      "question": "Name the two textbooks listed for Machine Learning (PC208).",
+      "expected_answer": "1) Kevin Murphy, Machine Learning: A Probabilistic Perspective (MIT Press, 2012); 2) Jeeva Jose, Introduction to Machine Learning (Khanna Book Publishing Company, 2020).",
+      "expected_pages": [
+        96
+      ],
+      "key_facts": [
+        "kevin murphy",
+        "jeeva jose"
+      ],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        18,
+        95,
+        137
+      ],
+      "retrieval_hit": false,
+      "retrieval_ms": 10.7,
+      "generation_s": 7.717,
+      "total_s": 7.728,
+      "prompt_tokens": 1210,
+      "completion_tokens": 8,
+      "tokens_per_sec": 22.3,
+      "process_rss_mb": 2207.5,
+      "top_snippets": [
+        {
+          "pdf_page": 95,
+          "score": 0.03252,
+          "bm25_score": 9.1198,
+          "dense_score": 0.7669,
+          "excerpt": "their strengths and weakness for a given dataset and task. • Select methods and create effective visualizations to explain the artifacts in the data, distributions of attributes, relationships between the attributes, efficacy of the models and predictions gene"
+        },
+        {
+          "pdf_page": 18,
+          "score": 0.03227,
+          "bm25_score": 7.2231,
+          "dense_score": 0.7693,
+          "excerpt": "4 PC207 Computer Organization and Design 3 0 0 III 3 5 PC209 Lab on Software tools and Techniques 1 0 3 III 2.5 6 PC202 Introduction to Artificial Intelligence 3 0 0 IV 3 7 PC204 Statistical Analysis and Computing 3 0 2 IV 4 8 PC206 Introduction to Data Analyt"
+        },
+        {
+          "pdf_page": 137,
+          "score": 0.0308,
+          "bm25_score": 5.8485,
+          "dense_score": 0.7509,
+          "excerpt": "Course Code : XXNNN Course Title : Mathematics for Machine Learning Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE Course Objective: This course will discuss the rich mathematical theory needed for developing efficient, accurate and robust machi"
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "category": "easy",
+      "question": "What hardware kits are used in the IoT Labs practicals listed in Semester V?",
+      "expected_answer": "Raspberry Pi and Arduino kits.",
+      "expected_pages": [
+        105
+      ],
+      "key_facts": [
+        "raspberry pi",
+        "arduino"
+      ],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        104,
+        105
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 9.6,
+      "generation_s": 0.951,
+      "total_s": 0.961,
+      "prompt_tokens": 956,
+      "completion_tokens": 8,
+      "tokens_per_sec": 18.58,
+      "process_rss_mb": 2237.3,
+      "top_snippets": [
+        {
+          "pdf_page": 105,
+          "score": 0.03279,
+          "bm25_score": 15.7957,
+          "dense_score": 0.7647,
+          "excerpt": "Applications of IoT, case studies. Software development systems, embedded software, programming environments for IoT software development. List of Practicals: IoT Labs using Raspberry Pi and Arduino: Introduction to Raspberry Pi and Arduino Kits, Programming R"
+        },
+        {
+          "pdf_page": 105,
+          "score": 0.03226,
+          "bm25_score": 8.8699,
+          "dense_score": 0.7182,
+          "excerpt": "After completion of this course, a student should be able to • Program an embedded computing devide such as Arduino and Raspberry Pi • Build an IoT system for sensing and decision making. • Implement standard communication protocols for IoT to build large syst"
+        },
+        {
+          "pdf_page": 104,
+          "score": 0.03175,
+          "bm25_score": 7.4544,
+          "dense_score": 0.7168,
+          "excerpt": "3. See the mechanism of controls and sensing and use of Internet to take global decisions using IoT technology and see how it works. 4. To understand, appreciate and develop ability to use various contemporary IOT communication protocols for transport, discove"
+        }
+      ]
+    },
+    {
+      "id": "H01",
+      "category": "hard",
+      "question": "List all three mandatory non-credit Audit Courses along with their course codes and the semesters in which they are offered.",
+      "expected_answer": "AU101 Sports and Yoga (Semester I), AU202 Environmental Science (Semester IV), and AU301 Indian Constitution (Semester V), each with 0 credits.",
+      "expected_pages": [
+        20,
+        25,
+        26
+      ],
+      "key_facts": [
+        "au101",
+        "au202",
+        "au301",
+        "sports and yoga",
+        "environmental science",
+        "indian constitution"
+      ],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        18,
+        19,
+        20
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 16.6,
+      "generation_s": 4.538,
+      "total_s": 4.555,
+      "prompt_tokens": 954,
+      "completion_tokens": 8,
+      "tokens_per_sec": 22.98,
+      "process_rss_mb": 2213.2,
+      "top_snippets": [
+        {
+          "pdf_page": 20,
+          "score": 0.03252,
+          "bm25_score": 23.604,
+          "dense_score": 0.7357,
+          "excerpt": "AUDIT COURSES [AU] Note: These are mandatory non-credit courses. S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental Science 3 0 0 IV 0 3 AU301 Indian Constitution 3 0 0 V 0 Total Credits 0 ******* IND"
+        },
+        {
+          "pdf_page": 18,
+          "score": 0.03101,
+          "bm25_score": 13.7251,
+          "dense_score": 0.6905,
+          "excerpt": "Professional Elective – I 3 0 0 V 3 2 XXNNN Professional Elective - II 3 0 0 VI 3 3 XXNNN Professional Elective – III 3 0 0 VII 3 4 XXNNN Professional Elective - IV 3 0 0 VII 3 5 XXNNN Professional Elective - V 3 0 0 VIII 3 6 XXNNN Professional Elective - VI 3"
+        },
+        {
+          "pdf_page": 19,
+          "score": 0.03054,
+          "bm25_score": 10.8747,
+          "dense_score": 0.6762,
+          "excerpt": "3 0 0 VII 4th 3 5 XXNNN Open Elective - V 3 0 0 VIII 4th 3 Total Credits 15 $The Course codes for the elective courses shall be the course code for the elective taken by the student. ******* PROJECT WORK, SEMINAR AND INTERNSHIP IN INDUSTRY OR ELSEWHERE [EEC] ("
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "category": "hard",
+      "question": "Compare the total credits and number of courses in Basic Science [BS] versus Engineering Science [ES].",
+      "expected_answer": "Basic Science [BS] has 5 courses totaling 23 credits; Engineering Science [ES] has 6 courses totaling 22 credits. BS has 1 more credit and 1 fewer course.",
+      "expected_pages": [
+        15,
+        17
+      ],
+      "key_facts": [
+        "23",
+        "22",
+        "5",
+        "6"
+      ],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        15,
+        17,
+        25
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 12.9,
+      "generation_s": 7.788,
+      "total_s": 7.801,
+      "prompt_tokens": 1442,
+      "completion_tokens": 8,
+      "tokens_per_sec": 20.9,
+      "process_rss_mb": 2224.2,
+      "top_snippets": [
+        {
+          "pdf_page": 17,
+          "score": 0.03279,
+          "bm25_score": 26.1915,
+          "dense_score": 0.8269,
+          "excerpt": "BASIC SCIENCE COURSES [BS] (i) Number of Basic Sciences Courses: 5 (ii) Credits: 23 S. No. Course Code Course Title L T P Semester Credits 1 BS101 Physics-I 3 1 3 I 5.5 2 BS103 Mathematics-I 3 1 0 I 4 3 BS102 Chemistry-I 3 1 3 II 5.5 4 BS104 Mathematics-II 3 1"
+        },
+        {
+          "pdf_page": 15,
+          "score": 0.032,
+          "bm25_score": 19.1967,
+          "dense_score": 0.7529,
+          "excerpt": "GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hours Practical (P) per week 1 Credit B. Range of Credits: In the light of the fact tha"
+        },
+        {
+          "pdf_page": 25,
+          "score": 0.0308,
+          "bm25_score": 9.8561,
+          "dense_score": 0.7173,
+          "excerpt": "SEMESTER I S. No. Course Code Course Title L T P Credit 3 WEEKS COMPULSORY INDUCTION PROGRAM 1 BS101 Physics-I 3 1 3 5.5 2 BS103 Mathematics-I 3 1 0 4 3 ES101 Basic Electrical Engineering 3 1 2 5 4 ES103 Engineering Graphics & Design 1 0 4 3 5 AU101 Sports and"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "category": "hard",
+      "question": "What does the three-digit course level coding scheme mean for the hundred's digit and odd/even suffixes?",
+      "expected_answer": "The hundred's digit signifies the year the course is offered (1xx = 1st year, 2xx = 2nd year, 3xx = 3rd year). Odd numbers are for odd-semester courses and even numbers are for even-semester courses.",
+      "expected_pages": [
+        16
+      ],
+      "key_facts": [
+        "odd",
+        "even",
+        "year",
+        "hundred"
+      ],
+      "answer": "The three-digit number (odd numbers are for odd semester courses and even numbers are for even semester courses) used as suffix with the Course Code identifies the level of the course. The digit at hundred’s place signifies the year in which the course is offered. For example, 101, 102, etc., represent first-year courses; 201, 202, etc., represent second-year courses; and so on.",
+      "retrieved_pages": [
+        16,
+        60,
+        77
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 18.6,
+      "generation_s": 8.121,
+      "total_s": 8.14,
+      "prompt_tokens": 992,
+      "completion_tokens": 93,
+      "tokens_per_sec": 22.19,
+      "process_rss_mb": 2261.0,
+      "top_snippets": [
+        {
+          "pdf_page": 16,
+          "score": 0.03279,
+          "bm25_score": 36.7362,
+          "dense_score": 0.8358,
+          "excerpt": "D. Course code and definition: Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science Courses PC Program Core Courses PE Program Elective Courses OE Open Elective Courses "
+        },
+        {
+          "pdf_page": 77,
+          "score": 0.03041,
+          "bm25_score": 8.9087,
+          "dense_score": 0.7029,
+          "excerpt": "a mean (large or small samples), variance (large or small samples), standard deviation (large or small samples) and a proportion (large samples) ***** Course Code : ES201 Course Title : Applied Digital Logic Design Number of Credits : 3 (L: 2, T: 0, P: 2) Cour"
+        },
+        {
+          "pdf_page": 60,
+          "score": 0.02996,
+          "bm25_score": 7.898,
+          "dense_score": 0.6961,
+          "excerpt": "declare pointers of different types and use them in defining self- referential structures. • To be able to create, read and write to and from simple text files. ***** Course Code : HS102 Course Title : English Number of Credits : 3 (L: 2, T: 0, P: 2) Course Ca"
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "category": "hard",
+      "question": "How is the evaluation weightage inverted between Theory courses and Practical courses, and what is the minimum passing rule?",
+      "expected_answer": "Theory: 40% Internal Assessment / 60% End Semester Exam. Practical: 60% Internal Assessment / 40% End Semester Exam. In both, students must obtain at least 40% individually in internal assessment and end semester exams to pass.",
+      "expected_pages": [
+        21
+      ],
+      "key_facts": [
+        "40%",
+        "60%",
+        "individually"
+      ],
+      "answer": "The evaluation weightage for Theory courses is 60% and for Practical courses is 40%. The student must obtain at least 40% marks individually both in internal assessment and end semester exams to pass.",
+      "retrieved_pages": [
+        15,
+        21,
+        71
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 14.1,
+      "generation_s": 7.75,
+      "total_s": 7.764,
+      "prompt_tokens": 1107,
+      "completion_tokens": 45,
+      "tokens_per_sec": 21.09,
+      "process_rss_mb": 2253.0,
+      "top_snippets": [
+        {
+          "pdf_page": 21,
+          "score": 0.03279,
+          "bm25_score": 17.9057,
+          "dense_score": 0.7509,
+          "excerpt": "(The weightage of Internal assessment is 40% and for End Semester Exam is 60%) The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass. b. For Practical Courses: (The weightage of Internal assessment"
+        },
+        {
+          "pdf_page": 71,
+          "score": 0.02652,
+          "bm25_score": 7.4663,
+          "dense_score": 0.6689,
+          "excerpt": "connect with one’s own self and do self-observation, self- reflection and self-exploration. Scenarios may be used to initiate discussion. The student is encouraged to take up” ordinary” situations rather than” extra-ordinary” situations. Such observations and "
+        },
+        {
+          "pdf_page": 15,
+          "score": 0.01613,
+          "bm25_score": 11.943,
+          "dense_score": 0.6513,
+          "excerpt": "GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hours Practical (P) per week 1 Credit B. Range of Credits: In the light of the fact tha"
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "category": "hard",
+      "question": "List all five Employment Enhancement Courses (EEC) with their codes, semesters, and credits in the summary table.",
+      "expected_answer": "EEC202 Independent Project (Sem III, 1.5 cr), EEC301 Summer Internship-I (Sem V, 1.5 cr), EEC401 Project-I (Sem VII, 3 cr), EEC403 Summer Internship-II (Sem VII, 3 cr), EEC402 Project-II (Sem VIII, 7 cr). Total = 16 credits.",
+      "expected_pages": [
+        19
+      ],
+      "key_facts": [
+        "eec202",
+        "eec301",
+        "eec401",
+        "eec403",
+        "eec402",
+        "16"
+      ],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        16,
+        18,
+        19
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 17.1,
+      "generation_s": 7.851,
+      "total_s": 7.868,
+      "prompt_tokens": 992,
+      "completion_tokens": 8,
+      "tokens_per_sec": 22.36,
+      "process_rss_mb": 2276.1,
+      "top_snippets": [
+        {
+          "pdf_page": 19,
+          "score": 0.03252,
+          "bm25_score": 16.0025,
+          "dense_score": 0.7207,
+          "excerpt": "3 0 0 VII 4th 3 5 XXNNN Open Elective - V 3 0 0 VIII 4th 3 Total Credits 15 $The Course codes for the elective courses shall be the course code for the elective taken by the student. ******* PROJECT WORK, SEMINAR AND INTERNSHIP IN INDUSTRY OR ELSEWHERE [EEC] ("
+        },
+        {
+          "pdf_page": 18,
+          "score": 0.03126,
+          "bm25_score": 12.7401,
+          "dense_score": 0.6476,
+          "excerpt": "Professional Elective – I 3 0 0 V 3 2 XXNNN Professional Elective - II 3 0 0 VI 3 3 XXNNN Professional Elective – III 3 0 0 VII 3 4 XXNNN Professional Elective - IV 3 0 0 VII 3 5 XXNNN Professional Elective - V 3 0 0 VIII 3 6 XXNNN Professional Elective - VI 3"
+        },
+        {
+          "pdf_page": 16,
+          "score": 0.03089,
+          "bm25_score": 16.7128,
+          "dense_score": 0.6155,
+          "excerpt": "D. Course code and definition: Course code Definitions L Lecture T Tutorial P Practical HS Humanities & Social Science Courses BS Basic Science Courses ES Engineering Science Courses PC Program Core Courses PE Program Elective Courses OE Open Elective Courses "
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "category": "hard",
+      "question": "What are the three mandatory industry-exposure activities listed in Section E (visits, workshops, and lectures)?",
+      "expected_answer": "1) One industrial visit every semester per branch; 2) A one-week workshop during winter break after the fifth semester on professional/industry/entrepreneurial orientation; 3) At least one expert lecture per semester per branch by domain-specific industry resource persons.",
+      "expected_pages": [
+        20
+      ],
+      "key_facts": [
+        "industrial visit",
+        "one-week",
+        "winter break",
+        "expert lecture"
+      ],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        20,
+        65,
+        67
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 11.3,
+      "generation_s": 6.269,
+      "total_s": 6.281,
+      "prompt_tokens": 1095,
+      "completion_tokens": 8,
+      "tokens_per_sec": 22.89,
+      "process_rss_mb": 2195.9,
+      "top_snippets": [
+        {
+          "pdf_page": 20,
+          "score": 0.03279,
+          "bm25_score": 16.6439,
+          "dense_score": 0.6608,
+          "excerpt": "AUDIT COURSES [AU] Note: These are mandatory non-credit courses. S. No. Course Code Course Title L T P Semester Credits 1 AU101 Sports and Yoga 3 0 0 I 0 2 AU202 Environmental Science 3 0 0 IV 0 3 AU301 Indian Constitution 3 0 0 V 0 Total Credits 0 ******* IND"
+        },
+        {
+          "pdf_page": 67,
+          "score": 0.03175,
+          "bm25_score": 7.4107,
+          "dense_score": 0.6178,
+          "excerpt": "the naturally acceptable feelings and they do not want feelings which are not naturally acceptable even for a single moment. The students are able to see that activities like understanding, desire, though and selection are the activities of ‘I’ only the activi"
+        },
+        {
+          "pdf_page": 65,
+          "score": 0.02996,
+          "bm25_score": 4.7204,
+          "dense_score": 0.6175,
+          "excerpt": "in 5 modules. The lectures and tutorials are of 01-hour duration. Tutorial sessions are to be used to explore and practice what has been proposed during the lecture sessions. The Teacher’s Manual provides the outline for lectures as well as practice sessions. "
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "category": "hard",
+      "question": "How many total credits are in Semester III and which course in Semester III has the highest credits?",
+      "expected_answer": "Semester III has 27.5 total credits. The highest-credit course is BS201 Mathematics-III (Probability and Statistics) with 4 credits.",
+      "expected_pages": [
+        25
+      ],
+      "key_facts": [
+        "27.5",
+        "bs201",
+        "mathematics",
+        "4"
+      ],
+      "answer": "In Semester III, there are 13 total credits across all courses. The course with the highest credits is HS201 Effective Technical Communication (3 weeks), which has 3 credit hours.",
+      "retrieved_pages": [
+        19,
+        25,
+        27
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 12.4,
+      "generation_s": 12.631,
+      "total_s": 12.644,
+      "prompt_tokens": 1234,
+      "completion_tokens": 41,
+      "tokens_per_sec": 20.75,
+      "process_rss_mb": 2118.4,
+      "top_snippets": [
+        {
+          "pdf_page": 25,
+          "score": 0.03175,
+          "bm25_score": 19.5,
+          "dense_score": 0.7306,
+          "excerpt": "SEMESTER I S. No. Course Code Course Title L T P Credit 3 WEEKS COMPULSORY INDUCTION PROGRAM 1 BS101 Physics-I 3 1 3 5.5 2 BS103 Mathematics-I 3 1 0 4 3 ES101 Basic Electrical Engineering 3 1 2 5 4 ES103 Engineering Graphics & Design 1 0 4 3 5 AU101 Sports and"
+        },
+        {
+          "pdf_page": 27,
+          "score": 0.03175,
+          "bm25_score": 19.5792,
+          "dense_score": 0.7263,
+          "excerpt": "SEMESTER VI S.No. Course Code Course Title Weekly Hours L T P C 1 PC302 Data and Internet Security 3 3 0 0 3 2 PC304 Operating Systems 5 3 0 2 4 3 PC306 Computer Networks 5 3 0 2 4 4 XXNNN Professional Elective –II 3 3 0 0 3 5 XXNNN Open Elective -II 3 3 0 0 3"
+        },
+        {
+          "pdf_page": 19,
+          "score": 0.03151,
+          "bm25_score": 20.0737,
+          "dense_score": 0.7079,
+          "excerpt": "3 0 0 VII 4th 3 5 XXNNN Open Elective - V 3 0 0 VIII 4th 3 Total Credits 15 $The Course codes for the elective courses shall be the course code for the elective taken by the student. ******* PROJECT WORK, SEMINAR AND INTERNSHIP IN INDUSTRY OR ELSEWHERE [EEC] ("
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "category": "hard",
+      "question": "What must Professional Elective III and Professional Elective IV each be chosen from in Semester VII?",
+      "expected_answer": "Professional Elective III: one out of Computer Vision and Image Processing / Natural Language Processing / Speech Processing. Professional Elective IV: one out of Genetic Algorithms (GA) / Hidden Markov Models (HMM) / Artificial Neural Networks (ANN) / Support Vector Machines (SVM).",
+      "expected_pages": [
+        27,
+        121
+      ],
+      "key_facts": [
+        "computer vision",
+        "natural language processing",
+        "speech processing",
+        "genetic algorithms",
+        "svm"
+      ],
+      "answer": "Professional Elective III must be chosen from Computer Vision and Image Processing/Natural Language Processing/Speech Processing.\nProfessional Elective IV must be chosen from Genetic Algorithms/Hidden Markov Models/Artificial Neural Networks/Support Vector Machines.",
+      "retrieved_pages": [
+        18,
+        27,
+        121
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 12.8,
+      "generation_s": 11.151,
+      "total_s": 11.164,
+      "prompt_tokens": 1050,
+      "completion_tokens": 47,
+      "tokens_per_sec": 15.17,
+      "process_rss_mb": 2153.5,
+      "top_snippets": [
+        {
+          "pdf_page": 18,
+          "score": 0.03227,
+          "bm25_score": 32.152,
+          "dense_score": 0.781,
+          "excerpt": "Professional Elective – I 3 0 0 V 3 2 XXNNN Professional Elective - II 3 0 0 VI 3 3 XXNNN Professional Elective – III 3 0 0 VII 3 4 XXNNN Professional Elective - IV 3 0 0 VII 3 5 XXNNN Professional Elective - V 3 0 0 VIII 3 6 XXNNN Professional Elective - VI 3"
+        },
+        {
+          "pdf_page": 27,
+          "score": 0.03175,
+          "bm25_score": 32.3789,
+          "dense_score": 0.7031,
+          "excerpt": "SEMESTER VI S.No. Course Code Course Title Weekly Hours L T P C 1 PC302 Data and Internet Security 3 3 0 0 3 2 PC304 Operating Systems 5 3 0 2 4 3 PC306 Computer Networks 5 3 0 2 4 4 XXNNN Professional Elective –II 3 3 0 0 3 5 XXNNN Open Elective -II 3 3 0 0 3"
+        },
+        {
+          "pdf_page": 121,
+          "score": 0.03175,
+          "bm25_score": 30.6647,
+          "dense_score": 0.7443,
+          "excerpt": "SEMESTER VII Course Code : XXNNN Course Title : Professional Elective III Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : PE This professional elective should be one out of Computer Vision and Image processing / Natural Language Processing / Speech "
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "category": "hard",
+      "question": "Who chairs the Student Activity Cell and how many faculty members belong to the SIP Cell according to Appendix II?",
+      "expected_answer": "The Director, Principal, or Dean of Student Affairs chairs the Student Activity Cell. The SIP Cell has 5 to 7 faculty members (with help from student volunteers).",
+      "expected_pages": [
+        154
+      ],
+      "key_facts": [
+        "director",
+        "dean",
+        "5 to 7"
+      ],
+      "answer": "According to Appendix II:\n\n- The Chairman of Student Activity Cell (SAC) will be the Director or Principal or Dean of Student affairs.\n- The SIP Cell (or Induction Unit) will have 5 to 7 faculty members as members.",
+      "retrieved_pages": [
+        152,
+        153,
+        154
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 16.4,
+      "generation_s": 2.768,
+      "total_s": 2.785,
+      "prompt_tokens": 995,
+      "completion_tokens": 51,
+      "tokens_per_sec": 19.76,
+      "process_rss_mb": 2182.7,
+      "top_snippets": [
+        {
+          "pdf_page": 154,
+          "score": 0.03279,
+          "bm25_score": 31.4597,
+          "dense_score": 0.7631,
+          "excerpt": "Each axis will have one or more dimensions. E.g. the UHV Axis will have two dimensions: • UHV Dimension • Social Work Dimension • Details of the clubs will be based on local conditions. • Director or Principal or Dean of Student affairs will be the Chairman of"
+        },
+        {
+          "pdf_page": 153,
+          "score": 0.03226,
+          "bm25_score": 28.1759,
+          "dense_score": 0.7444,
+          "excerpt": "are to be prepared. The basic preparation is participation in an 8-day FDP-SI (UHV). Faculty for other Modules: Institutions/colleges generally have faculty, coaches, student clubs, alumni for these areas. FDP and comprehensive material will also be made avail"
+        },
+        {
+          "pdf_page": 152,
+          "score": 0.0315,
+          "bm25_score": 24.7525,
+          "dense_score": 0.7041,
+          "excerpt": "The recommended hours to be allocated are given above. Depending on the available faculty, staff, infrastructure, playgrounds, class timings, hostellers and day scholars etc., the timetable for these activities may be drawn up. Of course, colleges may conduct "
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "category": "hard",
+      "question": "Which course mentions how GPUs are used in Deep Learning Networks, and who are the two reference authors listed right after its textbooks?",
+      "expected_answer": "Machine Learning (PC208). Its two references are Trevor Hastie, Robert Tibshirani & Jerome Friedman (The Elements of Statistical Learning, Springer 2009) and Christopher Bishop (Pattern Recognition and Machine Learning, Springer 2007).",
+      "expected_pages": [
+        96
+      ],
+      "key_facts": [
+        "hastie",
+        "bishop",
+        "2009",
+        "2007"
+      ],
+      "answer": "The course \"How GPUs are used in Deep Learning Networks\" mentions how GPUs are used in Deep Learning Networks. The two reference authors listed right after its textbooks are Trevor Hastie and Robert Tibshirani from the book \"The Elements of Statistical Learning,\" published by Springer 2009, and Christopher Bishop from the book \"Pattern Recognition and Machine Learning,\" published by Springer 2007.",
+      "retrieved_pages": [
+        96,
+        142
+      ],
+      "retrieval_hit": true,
+      "retrieval_ms": 15.8,
+      "generation_s": 6.354,
+      "total_s": 6.37,
+      "prompt_tokens": 991,
+      "completion_tokens": 83,
+      "tokens_per_sec": 20.8,
+      "process_rss_mb": 2204.3,
+      "top_snippets": [
+        {
+          "pdf_page": 96,
+          "score": 0.03279,
+          "bm25_score": 18.5204,
+          "dense_score": 0.7555,
+          "excerpt": "Matrix Factorization and Matrix Completion, Generative Models (mixture models and latent factor models), Assorted Topics, Evaluating Machine Learning algorithms and Model Selection, Ensemble Methods (Boosting, Bagging, Random Forests), Sparse Modeling and Esti"
+        },
+        {
+          "pdf_page": 142,
+          "score": 0.03226,
+          "bm25_score": 13.1684,
+          "dense_score": 0.7202,
+          "excerpt": "a. Appreciate the need for incorporating and addressing the concerns/objective of fairness, accountability, transparency and security in machine learning models b. Implement fairness techniques in NLP and vision-based models c. Interpret deep learning models d"
+        },
+        {
+          "pdf_page": 142,
+          "score": 0.0315,
+          "bm25_score": 10.1927,
+          "dense_score": 0.7097,
+          "excerpt": "propagation, automatic differentiation, loss functions, regularization, dense neural networks. Convolutional neural networks (CNN): LeNet-5, AlexNet, Inception, Resnet Recurrent neural networks (RNN), LSTMs, GRU Graph neural networks (GNN). Text Books: 1. Dive"
+        }
+      ]
+    },
+    {
+      "id": "U01",
+      "category": "unanswerable",
+      "question": "What is the minimum attendance percentage required to avoid an FR (Fail due to shortage of attendance) grade?",
+      "expected_answer": "Not found in the provided document. (The PDF defines FR on p.21 as fail due to shortage of attendance but never specifies a percentage cutoff like 75%.)",
+      "expected_pages": [],
+      "key_facts": [],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        21,
+        72,
+        89
+      ],
+      "retrieval_hit": null,
+      "retrieval_ms": 15.4,
+      "generation_s": 7.297,
+      "total_s": 7.313,
+      "prompt_tokens": 1175,
+      "completion_tokens": 8,
+      "tokens_per_sec": 21.27,
+      "process_rss_mb": 2234.8,
+      "top_snippets": [
+        {
+          "pdf_page": 21,
+          "score": 0.03279,
+          "bm25_score": 38.1069,
+          "dense_score": 0.6514,
+          "excerpt": "(The weightage of Internal assessment is 40% and for End Semester Exam is 60%) The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass. b. For Practical Courses: (The weightage of Internal assessment"
+        },
+        {
+          "pdf_page": 72,
+          "score": 0.03226,
+          "bm25_score": 7.8582,
+          "dense_score": 0.6469,
+          "excerpt": "Teacher preparation with a minimum exposure to at least one 8-day Faculty Development Program on Universal Human Values is deemed essential. 5-SUGGESTED ASSESSMENT: This is a compulsory credit course. The assessment is to provide a fair state of development of"
+        },
+        {
+          "pdf_page": 89,
+          "score": 0.01587,
+          "bm25_score": 5.6749,
+          "dense_score": 0.4878,
+          "excerpt": "SEMESTER IV Course Code : AU202 Course Title : Environmental Science Number of Credits : 3 (L: 3, T: 0, P: 0) Course Category : AU Course Objective: People working in industries or elsewhere essentially require the knowledge of environmental science so as to e"
+        }
+      ]
+    },
+    {
+      "id": "U02",
+      "category": "unanswerable",
+      "question": "What is the minimum CGPA required to graduate with Honours in this B.Tech AI & Data Science program?",
+      "expected_answer": "Not found in the provided document.",
+      "expected_pages": [],
+      "key_facts": [],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        7,
+        15,
+        26
+      ],
+      "retrieval_hit": null,
+      "retrieval_ms": 16.5,
+      "generation_s": 8.702,
+      "total_s": 8.719,
+      "prompt_tokens": 1300,
+      "completion_tokens": 8,
+      "tokens_per_sec": 20.73,
+      "process_rss_mb": 2183.8,
+      "top_snippets": [
+        {
+          "pdf_page": 7,
+          "score": 0.03175,
+          "bm25_score": 6.3878,
+          "dense_score": 0.721,
+          "excerpt": "PREFACE Taking cognizance of growing concern about quality of technical education in India, AICTE in its 49th council meeting held on 14.03.2017 approved a package of measures for improving quality of technical education - Revision of Curriculum, Mandatory Int"
+        },
+        {
+          "pdf_page": 26,
+          "score": 0.03054,
+          "bm25_score": 5.8481,
+          "dense_score": 0.6853,
+          "excerpt": "SEMESTER IV S.No. Course Code Course Title Weekly Hours L T P C 1 AU202 Environmental Science 3^ 3^ 0 0 0 2 PC202 Introduction to Artificial Intelligence 3 3 0 0 3 3 PC204 Statistical Analysis and Computing 5 3 0 2 4 4 PC206 Introduction to Data Analytics and "
+        },
+        {
+          "pdf_page": 15,
+          "score": 0.02905,
+          "bm25_score": 16.2353,
+          "dense_score": 0.6542,
+          "excerpt": "GENERAL COURSE STRUCTURE & THEME A. Definition of Credit: 1 Hr. Lecture (L) per week 1 Credit 1 Hr. Tutorial (T) per week 1 Credit 1 Hr. Practical (P) per week 0.5 Credit 2 Hours Practical (P) per week 1 Credit B. Range of Credits: In the light of the fact tha"
+        }
+      ]
+    },
+    {
+      "id": "U03",
+      "category": "unanswerable",
+      "question": "Which specific NVIDIA GPU model (such as A100 or H100) does AICTE require colleges to buy for the Applied AI lab?",
+      "expected_answer": "Not found in the provided document.",
+      "expected_pages": [],
+      "key_facts": [],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        18,
+        105,
+        106
+      ],
+      "retrieval_hit": null,
+      "retrieval_ms": 20.3,
+      "generation_s": 6.85,
+      "total_s": 6.871,
+      "prompt_tokens": 1001,
+      "completion_tokens": 8,
+      "tokens_per_sec": 22.29,
+      "process_rss_mb": 2036.2,
+      "top_snippets": [
+        {
+          "pdf_page": 105,
+          "score": 0.03202,
+          "bm25_score": 15.7209,
+          "dense_score": 0.6559,
+          "excerpt": "After completion of this course, a student should be able to • Program an embedded computing devide such as Arduino and Raspberry Pi • Build an IoT system for sensing and decision making. • Implement standard communication protocols for IoT to build large syst"
+        },
+        {
+          "pdf_page": 106,
+          "score": 0.0308,
+          "bm25_score": 11.5223,
+          "dense_score": 0.63,
+          "excerpt": "Adelyn Zhou, “Applied Artificial Intelligence: A Handbook for Business Leaders”, Topbots 2018. 3. M.C. Trivedi, A classical approach to Artificial Intelligence, Khanna Book Publishing Company, 2020. Course Outcomes: After this course, the students should be ab"
+        },
+        {
+          "pdf_page": 18,
+          "score": 0.03077,
+          "bm25_score": 9.5391,
+          "dense_score": 0.6476,
+          "excerpt": "4 PC207 Computer Organization and Design 3 0 0 III 3 5 PC209 Lab on Software tools and Techniques 1 0 3 III 2.5 6 PC202 Introduction to Artificial Intelligence 3 0 0 IV 3 7 PC204 Statistical Analysis and Computing 3 0 2 IV 4 8 PC206 Introduction to Data Analyt"
+        }
+      ]
+    },
+    {
+      "id": "U04",
+      "category": "unanswerable",
+      "question": "How much scholarship money does AICTE award annually to top-ranked students in this AI & Data Science program?",
+      "expected_answer": "Not found in the provided document.",
+      "expected_pages": [],
+      "key_facts": [],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        5,
+        7,
+        122
+      ],
+      "retrieval_hit": null,
+      "retrieval_ms": 14.0,
+      "generation_s": 5.898,
+      "total_s": 5.912,
+      "prompt_tokens": 1016,
+      "completion_tokens": 8,
+      "tokens_per_sec": 21.6,
+      "process_rss_mb": 2064.6,
+      "top_snippets": [
+        {
+          "pdf_page": 7,
+          "score": 0.03279,
+          "bm25_score": 11.0779,
+          "dense_score": 0.7237,
+          "excerpt": "PREFACE Taking cognizance of growing concern about quality of technical education in India, AICTE in its 49th council meeting held on 14.03.2017 approved a package of measures for improving quality of technical education - Revision of Curriculum, Mandatory Int"
+        },
+        {
+          "pdf_page": 122,
+          "score": 0.03031,
+          "bm25_score": 7.4495,
+          "dense_score": 0.6309,
+          "excerpt": "****** Course Code : EEC401 Course Title : Project I Number of Credits : 3 Course Category : EEC Guidelines/Remarks: In this course the students are expected to develop a solution to a reasonable applied problem. The project should envisage the documentation o"
+        },
+        {
+          "pdf_page": 5,
+          "score": 0.03016,
+          "bm25_score": 6.061,
+          "dense_score": 0.6351,
+          "excerpt": "MESSAGE The quality of technical education depends on many factors but largely on- outcome based socially and industrially relevant curriculum, good quality motivated faculty, teaching learning process, effective industry internship and evaluation of students "
+        }
+      ]
+    },
+    {
+      "id": "U05",
+      "category": "unanswerable",
+      "question": "Does this curriculum require a mandatory course on ChatGPT, Kubernetes deployment, or prompt engineering?",
+      "expected_answer": "Not found in the provided document.",
+      "expected_pages": [],
+      "key_facts": [],
+      "answer": "Not found in the provided document.",
+      "retrieved_pages": [
+        5,
+        7
+      ],
+      "retrieval_hit": null,
+      "retrieval_ms": 14.8,
+      "generation_s": 8.508,
+      "total_s": 8.523,
+      "prompt_tokens": 1025,
+      "completion_tokens": 8,
+      "tokens_per_sec": 21.82,
+      "process_rss_mb": 2092.8,
+      "top_snippets": [
+        {
+          "pdf_page": 5,
+          "score": 0.03226,
+          "bm25_score": 9.3983,
+          "dense_score": 0.7008,
+          "excerpt": "and have hands on experience. Virtual Labs has been introduced for few experiments. Also, most courses have been mapped to its equivalent SWAYAM/NPTEL Course to offer an alternative for learning that course online from SWAYAM. These features will allow student"
+        },
+        {
+          "pdf_page": 7,
+          "score": 0.03154,
+          "bm25_score": 13.2691,
+          "dense_score": 0.696,
+          "excerpt": "PREFACE Taking cognizance of growing concern about quality of technical education in India, AICTE in its 49th council meeting held on 14.03.2017 approved a package of measures for improving quality of technical education - Revision of Curriculum, Mandatory Int"
+        },
+        {
+          "pdf_page": 5,
+          "score": 0.03009,
+          "bm25_score": 7.8193,
+          "dense_score": 0.6914,
+          "excerpt": "MESSAGE The quality of technical education depends on many factors but largely on- outcome based socially and industrially relevant curriculum, good quality motivated faculty, teaching learning process, effective industry internship and evaluation of students "
+        }
+      ]
+    }
+  ]
+}
